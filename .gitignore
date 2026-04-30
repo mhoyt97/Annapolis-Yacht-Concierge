@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Local server / tooling
+node_modules/
+
+# Python cache (if you add tooling later)
+__pycache__/
+*.pyc

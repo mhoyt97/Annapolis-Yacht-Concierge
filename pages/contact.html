@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Annapolis Yacht Concierge</title>
+    <meta name="description" content="Contact Annapolis Yacht Concierge for luxury yacht restoration and maintenance services. Located in Annapolis, MD. Request consultation for your vessel.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+    <!-- Floating Consultation Button -->
+    <button class="floating-consultation" aria-label="Request Consultation">
+        <i class="fas fa-calendar-check"></i>
+        <span>Consultation</span>
+    </button>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <a href="../index.html">
+                    <span class="brand-name">Annapolis Yacht Concierge</span>
+                    <span class="brand-tagline">Excellence in Every Detail</span>
+                </a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="membership.html">Membership</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-background">
+            <img src="../assets/images/photo-1540979388789-6cee28a1cdc9-b96f76a2.jpg" alt="Annapolis marina">
+        </div>
+        <div class="page-hero-content">
+            <h1 class="page-hero-title fade-in">Let's Discuss Your Vessel</h1>
+            <p class="page-hero-subtitle fade-in-delay">Begin your journey to maritime excellence</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="contact-content">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form fade-in-scroll">
+                    <h2>Request a Consultation</h2>
+                    <p style="margin-bottom: 2rem;">Tell us about your vessel and service needs. We'll respond within 24 hours to schedule your personal consultation.</p>
+                    
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="vessel">Vessel Type & Size *</label>
+                            <input type="text" id="vessel" name="vessel" placeholder="e.g., 45' Sailboat, 80' Motor Yacht" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service">Service Interest *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a Service</option>
+                                <option value="paint">Paint & Gelcoat Restoration</option>
+                                <option value="wood">Fine Woodworking</option>
+                                <option value="fiberglass">Fiberglass Repair</option>
+                                <option value="detailing">Washdowns & Waxing</option>
+                                <option value="concierge">Concierge Care</option>
+                                <option value="membership">Membership Programs</option>
+                                <option value="other">Other / Multiple Services</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Messages / Pictures</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your vessel's needs..."></textarea>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="btn btn-primary btn-large">Schedule Vessel Review</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Contact Information -->
+                <div class="contact-info fade-in-scroll">
+                    <h3>Get in Touch</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p>(443) 991-9958</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p><a href="mailto:excellence@annapolisyacht.com">excellence@annapolisyacht.com</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-anchor"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Service Area</h4>
+                            <p>Annapolis, Baltimore, Eastern Shore,<br>
+                            and throughout the Chesapeake Bay</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="map-placeholder">
+            <i class="fas fa-map-marked-alt" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+            <h3>Located in Historic Annapolis</h3>
+            <p>Heart of the Chesapeake Bay Yachting Community</p>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Emergency Service Available</h2>
+                <p>24/7 emergency response for members and established clients.</p>
+                <div class="cta-buttons">
+                    <a href="tel:443-991-9958" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone"></i> Call Now
+                    </a>
+                    <a href="membership.html" class="btn btn-outline btn-large">Learn About Membership</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Annapolis Yacht Concierge</h3>
+                    <p class="footer-tagline">Excellence in Every Detail</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/annapolis_yacht_concierge" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/company/annapolis-yacht-concierge" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://www.facebook.com/annapolisyachtconcierge" target="_blank" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-nav">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="membership.html">Membership</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-services">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#paint-restoration">Paint Restoration</a></li>
+                        <li><a href="services.html#woodworking">Fine Woodworking</a></li>
+                        <li><a href="services.html#fiberglass">Fiberglass Repair</a></li>
+                        <li><a href="services.html#concierge">Concierge Care</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> (443) 991-9958</li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:excellence@annapolisyacht.com">excellence@annapolisyacht.com</a></li>
+                        <li><i class="fas fa-map-marker-alt"></i> 7 Dock Street<br>Annapolis, MD 21401</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Annapolis Yacht Concierge. All rights reserved.</p>
+                <p>Serving Annapolis and the Chesapeake Bay Region</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

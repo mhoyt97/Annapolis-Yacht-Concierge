@@ -1,0 +1,948 @@
+/* =========================================
+   Annapolis Yacht Concierge - Page Specific Styles
+   ========================================= */
+
+/* Page Hero */
+.page-hero {
+    position: relative;
+    height: 60vh;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: 80px;
+}
+
+.page-hero-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.page-hero-background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+}
+
+.page-hero-background::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, 
+        rgba(10, 37, 64, 0.1) 0%, 
+        rgba(10, 37, 64, 0.3) 100%);
+}
+
+.page-hero-content {
+    text-align: center;
+    color: var(--white);
+    z-index: 1;
+    padding: 0 20px;
+}
+
+.page-hero-title {
+    color: var(--white);
+    margin-bottom: 0.5rem;
+}
+
+.page-hero-subtitle {
+    font-size: 1.125rem;
+    font-weight: 300;
+    opacity: 0.95;
+}
+
+/* About Page Specific */
+.heritage-section {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.heritage-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.heritage-content h2 {
+    margin-bottom: 1.5rem;
+}
+
+.gold-divider-left {
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin: 1.5rem 0;
+}
+
+.heritage-content p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+}
+
+.heritage-image img {
+    width: 100%;
+    border-radius: 4px;
+    box-shadow: var(--shadow-lg);
+}
+
+.founder-section {
+    background: var(--off-white);
+    padding: 4rem 0;
+}
+
+.founder-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.founder-quote {
+    font-family: var(--font-serif);
+    font-size: 1.75rem;
+    color: var(--navy);
+    font-style: italic;
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.founder-cite {
+    display: block;
+    font-style: normal;
+}
+
+.founder-cite strong {
+    display: block;
+    color: var(--navy);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.founder-cite span {
+    color: var(--gold);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.values-section {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 3rem;
+}
+
+.value-card {
+    text-align: center;
+    padding: 2rem;
+}
+
+.value-icon {
+    font-size: 2.5rem;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+}
+
+.value-card h3 {
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+.value-card p {
+    color: var(--gray-dark);
+    line-height: 1.7;
+}
+
+.team-section {
+    background: var(--off-white);
+    padding: 4rem 0;
+}
+
+.team-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    text-align: center;
+}
+
+.stat-item {
+    padding: 1rem;
+}
+
+.stat-number {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 1rem;
+    color: var(--navy);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.certifications-section {
+    padding: 4rem 0;
+    background: var(--white);
+}
+
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.cert-item {
+    text-align: center;
+    padding: 2rem;
+    background: var(--off-white);
+    border-radius: 4px;
+    transition: var(--transition);
+}
+
+.cert-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.cert-item i {
+    font-size: 2rem;
+    color: var(--gold);
+    margin-bottom: 1rem;
+}
+
+.cert-item h4 {
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+}
+
+.cert-item p {
+    color: var(--gray-medium);
+    font-size: 0.9rem;
+}
+
+/* Services Page Specific */
+.service-hero {
+    background: var(--off-white);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.service-hero h2 {
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+.service-hero p {
+    font-size: 1.25rem;
+    color: var(--gray-dark);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.service-section {
+    padding: 4rem 0;
+    position: relative;
+}
+
+.service-section:nth-child(even) {
+    background: var(--off-white);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.service-grid.reverse {
+    direction: rtl;
+}
+
+.service-grid.reverse > * {
+    direction: ltr;
+}
+
+.service-content h3 {
+    color: var(--navy);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.service-content p {
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+}
+
+.service-features {
+    list-style: none;
+    margin: 2rem 0;
+}
+
+.service-features li {
+    padding-left: 1.5rem;
+    position: relative;
+    margin-bottom: 1rem;
+    color: var(--gray-dark);
+}
+
+.service-features li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+}
+
+.service-image {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: var(--shadow-lg);
+}
+
+.service-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Membership Page Specific */
+.membership-intro {
+    padding: 4rem 0;
+    background: var(--off-white);
+    text-align: center;
+}
+
+.membership-intro h2 {
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+.membership-intro p {
+    font-size: 1.125rem;
+    color: var(--gray-dark);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.membership-tiers {
+    padding: 5rem 0;
+}
+
+.tiers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.tier-card {
+    background: var(--white);
+    border: 1px solid var(--gray-light);
+    border-radius: 4px;
+    padding: 3rem 2rem;
+    text-align: center;
+    position: relative;
+    transition: var(--transition);
+}
+
+.tier-card.featured {
+    border-color: var(--gold);
+    transform: scale(1.05);
+    box-shadow: var(--shadow-lg);
+}
+
+.tier-badge {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--gold);
+    color: var(--white);
+    padding: 0.25rem 1rem;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-radius: 20px;
+}
+
+.tier-name {
+    font-family: var(--font-serif);
+    font-size: 1.75rem;
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+}
+
+.tier-price {
+    font-size: 2.5rem;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.tier-price span {
+    font-size: 1rem;
+    color: var(--gray-medium);
+    font-weight: 400;
+}
+
+.tier-description {
+    color: var(--gray-dark);
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+}
+
+.tier-features {
+    list-style: none;
+    margin: 2rem 0;
+    text-align: left;
+}
+
+.tier-features li {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid var(--gray-light);
+    color: var(--gray-dark);
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.tier-features li::before {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+}
+
+.tier-cta {
+    margin-top: 2rem;
+}
+
+/* Portfolio Page Specific */
+.portfolio-intro {
+    padding: 4rem 0;
+    background: var(--off-white);
+    text-align: center;
+}
+
+.portfolio-filters {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 3rem 0;
+}
+
+.filter-btn {
+    background: transparent;
+    color: var(--navy);
+    border: 1px solid var(--navy);
+    padding: 0.5rem 1.5rem;
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    cursor: pointer;
+    transition: var(--transition);
+    border-radius: 2px;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--navy);
+    color: var(--white);
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.portfolio-item {
+    position: relative;
+    background: var(--white);
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    transition: var(--transition);
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.portfolio-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.portfolio-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.portfolio-item:hover .portfolio-image img {
+    transform: scale(1.1);
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 37, 64, 0.9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-overlay-content {
+    text-align: center;
+    color: var(--white);
+}
+
+.portfolio-overlay-content h4 {
+    color: var(--white);
+    margin-bottom: 0.5rem;
+}
+
+.portfolio-overlay-content p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.portfolio-info {
+    padding: 1.5rem;
+}
+
+.portfolio-title {
+    font-family: var(--font-serif);
+    color: var(--navy);
+    margin-bottom: 0.5rem;
+}
+
+.portfolio-category {
+    color: var(--gold);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Before/After Slider */
+.before-after-container {
+    position: relative;
+    max-width: 800px;
+    margin: 3rem auto;
+}
+
+.before-after-slider {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.before-after-slider img {
+    width: 100%;
+    display: block;
+}
+
+.after-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.slider-handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 40px;
+    height: 40px;
+    background: var(--gold);
+    border-radius: 50%;
+    cursor: ew-resize;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: var(--shadow-md);
+}
+
+.slider-handle i {
+    color: var(--white);
+}
+
+/* Contact Page Specific */
+.contact-hero {
+    background: var(--off-white);
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.contact-content {
+    padding: 5rem 0;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+}
+
+.contact-form {
+    background: var(--white);
+    padding: 3rem;
+    border-radius: 4px;
+    box-shadow: var(--shadow-md);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    color: var(--navy);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid var(--gray-light);
+    border-radius: 2px;
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    transition: var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--gold);
+}
+
+.form-group textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.form-submit {
+    margin-top: 2rem;
+}
+
+.contact-info {
+    padding: 2rem;
+}
+
+.contact-info h3 {
+    color: var(--navy);
+    margin-bottom: 2rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.info-icon {
+    width: 40px;
+    height: 40px;
+    background: var(--gold);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.info-content h4 {
+    color: var(--navy);
+    margin-bottom: 0.25rem;
+    font-size: 1.1rem;
+}
+
+.info-content p {
+    color: var(--gray-dark);
+    font-size: 0.95rem;
+}
+
+.map-section {
+    padding: 0;
+    height: 400px;
+    background: var(--gray-light);
+    position: relative;
+}
+
+.map-placeholder {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: var(--gray-medium);
+}
+
+/* Testimonials Grid */
+.testimonials-section {
+    background: var(--off-white);
+    padding: 5rem 0;
+}
+
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 4px;
+    box-shadow: var(--shadow-md);
+}
+
+.testimonial-card blockquote {
+    font-style: italic;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+    line-height: 1.7;
+}
+
+.testimonial-card cite {
+    display: block;
+    font-style: normal;
+}
+
+.testimonial-card strong {
+    display: block;
+    color: var(--navy);
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+}
+
+.testimonial-card span {
+    color: var(--gold);
+    font-size: 0.9rem;
+}
+
+/* Benefits Section */
+.benefits-section {
+    background: var(--white);
+    padding: 5rem 0;
+}
+
+/* Additional Services */
+.additional-services {
+    background: var(--off-white);
+    padding: 5rem 0;
+}
+
+/* Service Detail Pages */
+.service-detail-intro {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.detail-intro-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.lead-text {
+    font-size: 1.25rem;
+    line-height: 1.8;
+    color: var(--gray-dark);
+    margin-bottom: 1.5rem;
+}
+
+.process-section {
+    background: var(--off-white);
+    padding: 5rem 0;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.process-step {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 4px;
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.process-step:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.process-number {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 1rem;
+    opacity: 0.3;
+}
+
+.process-step h3 {
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+.process-step p {
+    color: var(--gray-dark);
+    line-height: 1.7;
+}
+
+.service-gallery {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 4px;
+    height: 300px;
+    box-shadow: var(--shadow-md);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.services-offered {
+    background: var(--off-white);
+    padding: 5rem 0;
+}
+
+.materials-section {
+    padding: 5rem 0;
+    background: var(--white);
+}
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.material-item {
+    padding: 2rem;
+    background: var(--off-white);
+    border-left: 3px solid var(--gold);
+    border-radius: 4px;
+}
+
+.material-item h3 {
+    color: var(--navy);
+    margin-bottom: 1rem;
+}
+
+.material-item p {
+    color: var(--gray-dark);
+    line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 968px) {
+    .heritage-grid,
+    .service-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .service-grid.reverse {
+        direction: ltr;
+    }
+    
+    .page-hero {
+        height: 40vh;
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tiers-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .tier-card.featured {
+        transform: none;
+    }
+    
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
